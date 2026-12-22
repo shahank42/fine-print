@@ -1,0 +1,702 @@
+{
+  "policies": {
+    "retail_returns": {
+      "title": "Northstar Goods Return, Exchange & Warranty Policy",
+      "text": "# Standard Return Window\nCustomers may return most items within 30 days of the delivery date. Returns initiated after 30 days from delivery are not accepted.\n\n# Condition & Packaging\nReturned items must be unused, unworn, and unwashed with all original tags attached and inside the original packaging. Customers must include the order number or original receipt with every return shipment.\n\n# Return Shipping & Restocking Fees\nA prepaid return shipping label is available for $6.95, which is deducted from the refund. Return shipping is free only if the item arrived damaged, defective, or incorrect. Opened electronics are subject to a 15% restocking fee unless defective.\n\n# Refunds\nApproved refunds are issued within 5 to 7 business days after the warehouse completes inspection. Refunds go back to the original payment method. Gift returns are refunded as Northstar Goods store credit only, not to the purchaser's card.\n\n# Exchanges & Damaged Items\nIf an item arrives damaged or defective, customers may request a free replacement within 14 days of delivery. Replacement requests require clear photo proof of the damage and the shipping box. Size and color exchanges are processed as a standard return and new order.\n\n# Final Sale & Non-Returnable Items\nFinal sale clearance items, personalized or monogrammed goods, and digital gift cards are not eligible for returns, refunds, or exchanges. Underwear and swimwear with removed hygiene liners cannot be returned for safety reasons.\n\n# Warranty & Support Hours\nNon-consumable products carry a 1-year limited warranty covering manufacturing defects only, excluding accidental damage or normal wear. Customers can reach support by emailing support@northstargoods.com Monday through Friday from 9am to 6pm ET."
+    },
+    "saas_billing": {
+      "title": "Cloudline Workspace Billing, Cancellation & SLA Policy",
+      "text": "# Monthly & Annual Plans\nMonthly subscriptions renew automatically each month and do not offer partial-month or prorated refunds when canceled mid-cycle. Annual subscriptions are eligible for a full refund only if requested within 14 days of the initial purchase or renewal date. After 14 days, annual subscriptions are non-refundable for the remainder of the billing term.\n\n# Plan Upgrades & Seat Changes\nUpgrading to a higher plan tier or adding seats takes effect immediately and is billed on a prorated basis for the remaining days in the current cycle. Downgrading to a lower tier or removing seats takes effect at the start of the next billing cycle, with no credit issued for unused time in the current cycle.\n\n# Cancellation & Data Retention\nWorkspace admins may cancel anytime from Billing Settings in the admin console. Canceled workspaces remain accessible in read-only mode for 30 days after cancellation. After 30 days, all workspace data, files, and audit logs are permanently deleted and cannot be recovered.\n\n# Free Trial\nNew organizations receive a 14-day free trial of the Pro plan with no credit card required. Trial accounts do not automatically convert into paid subscriptions; customers must manually add a payment method to continue after the trial ends.\n\n# Enterprise SLA Credits\nOnly Enterprise plan customers are covered by a 99.9% monthly uptime SLA. If monthly uptime falls below 99.9%, Enterprise customers may request a service credit equal to 10% of that month's subscription fee. SLA credit requests must be submitted within 15 days after the end of the affected month.\n\n# Support Channels\nStandard and Pro plans include email support with a response target of 24 business hours. Enterprise plans include 24/7 phone support and a dedicated Slack channel."
+    },
+    "airline_policy": {
+      "title": "Skybridge Air Fare, Baggage, Delay & Refund Policy",
+      "text": "# 1. Fare Families and Ticket Basics\n1.1 Skybridge Air Inc. offers four fare families: Basic Economy, Main Cabin, Comfort, and SkyFirst. Each ticket is issued for one named passenger and is non-transferable. Every ticket includes one personal item and one carry-on bag that meet the size and weight limits in Section 2.\n1.2 Name corrections are permitted once without charge if requested within 24 hours of booking and the correction is limited to a spelling error. After 24 hours, a name change is treated as a cancellation and rebooking under Section 3. Government-issued photo identification must match the ticket at check-in.\n1.3 Fares are quoted in U.S. dollars and include government taxes and carrier charges unless a quote states otherwise. For example, a Main Cabin one-way fare may be $149.50 before optional fees. Optional services, e.g., checked bags, priority boarding, and pet carriage, are priced separately.\n1.4 Children under age 2 may travel on an adult's lap for a $50 lap-child fee on domestic flights; international lap children are charged 10% of the adult fare plus taxes. Each adult may accompany only one lap child.\n\n# 2. Carry-On, Checked Baggage, Weight and Dimensions\n2.1 A personal item may not exceed 40 x 30 x 20 cm (16 x 12 x 8 in) and must fit under the seat in front of the passenger. A carry-on bag may not exceed 55 x 40 x 23 cm (22 x 16 x 9 in), including wheels and handles, and may weigh no more than 10 kg (22 lb).\n2.2 Each fare includes one checked bag at no additional charge, subject to the limits and exclusions in Section 9. A first checked bag may weigh up to 23 kg (50 lb) and measure up to 158 linear cm (62 in), i.e., length plus width plus height.\n2.3 A second checked bag may weigh up to 23 kg and measure up to 158 linear cm. A second checked bag costs $100 each way on Main Cabin and Comfort tickets and is included at no charge on SkyFirst tickets.\n2.4 A checked bag weighing more than 23 kg but no more than 32 kg costs an overweight fee of $100 per bag each way. A bag weighing more than 32 kg is not accepted as checked baggage and must be shipped as cargo. A bag measuring more than 158 linear cm but no more than 203 linear cm costs an oversize fee of $100 per bag each way; a bag over 203 linear cm is not accepted. Overweight and oversize fees are cumulative.\n2.5 A carry-on bag that exceeds 10 kg or the size limit must be checked and is subject to the applicable checked-bag fee. Duty-free bags and mobility devices are exempt from the carry-on limit; mobility devices are carried free of charge.\n\n# 3. Cancellations, Changes and Refunds\n3.1 Every ticket may be canceled within 24 hours of booking for a full refund to the original form of payment, subject to the timing condition in Section 9.3.\n3.2 Refunds are issued only to the original payer and according to the payment-method timelines in Section 10. Service fees are not refundable once the service has been provided.\n3.3 After the 24-hour period, Main Cabin and Comfort tickets may be changed without a change fee, although the passenger must pay any fare difference. Basic Economy tickets cannot be changed or refunded after the 24-hour period, except as provided in Section 9. SkyFirst tickets are fully refundable at any time before departure.\n3.4 If Skybridge cancels a flight and cannot rebook the passenger within 2 hours of the original departure time, the passenger may choose a full refund to the original payment method or a travel credit equal to 110% of the unused fare. Refunds for unused government taxes are always available.\n\n# 4. Delays, Cancellations, Meals and Hotels\n4.1 When a delay is within Skybridge's control and exceeds 3 hours, or when Skybridge cancels a flight and does not rebook the passenger the same day, Skybridge provides a $20 meal voucher per passenger. For an overnight delay caused by a controllable event, Skybridge provides a hotel voucher of up to $150 per room per night and two ground-transport vouchers up to $35 each.\n4.2 When a controllable delay exceeds 4 hours, the passenger may choose a full refund instead of rebooking. A refund under this section is processed under Section 10 and is not reduced by the $75 service fee in Section 9.3.\n4.3 For cancellations or delays caused by weather, air traffic control, a security directive, or other extraordinary circumstances, Skybridge does not provide meal or hotel vouchers. Skybridge will rebook the passenger on the next available Skybridge flight at no charge or provide a travel credit for the unused fare.\n4.4 For flights departing from the European Union, the European Economic Area, or the United Kingdom, Skybridge pays statutory compensation of EUR 250, EUR 400, or EUR 600 based on flight distance when arrival is delayed by 3 hours or more, unless the disruption was caused by extraordinary circumstances. This compensation is separate from the vouchers in Section 4.1. For flights departing or arriving in the U.S., Skybridge follows the U.S. Department of Transportation tarmac-delay rule: passengers receive food and water after 2 hours on the tarmac, and domestic flights must return to a gate after 3 hours (4 hours for international flights) unless a safety or security exception applies.\n\n# 5. Same-Day Standby and Travel Credits\n5.1 Same-day standby on an earlier Skybridge flight costs $75 per passenger on Main Cabin and Comfort tickets. The fee is waived for SkyFirst passengers and for Platinum elite members. Basic Economy tickets are not eligible for same-day standby.\n5.2 Standby is available only for the same origin and destination on the same calendar day, is subject to seat availability, and does not guarantee a seat. A passenger who clears standby receives the original fare's baggage allowance.\n5.3 When a cancellation produces a travel credit, the credit is valid for 12 months from the date it is issued. Travel credits are non-transferable, cannot be redeemed for cash, and may be used only toward Skybridge-operated flights, not partner flights or baggage fees.\n5.4 Travel credits are applied automatically when the passenger enters the credit code at booking. If a booking using a credit is later canceled, the remaining credit keeps the original expiration date.\n\n# 6. Pets, Service Animals and Cargo\n6.1 A cat or dog may travel in the cabin on domestic U.S. flights if the pet and carrier together weigh no more than 9 kg (20 lb) and the carrier fits under the seat (maximum 45 x 30 x 20 cm). The in-cabin pet fee is $125 each way. Only one pet carrier is permitted per passenger, and in-cabin pets are not permitted on flights to or from Hawaii or on international flights, except as service animals.\n6.2 Service animals travel free of charge in the cabin when advance notice is given at least 48 hours before departure and the animal is trained to perform a task for a person with a disability. Emotional support animals are not treated as service animals and must travel as pets under Section 6.1.\n6.3 Pets may travel as cargo only through Skybridge Cargo, subject to advance booking, a $250 cargo fee, and temperature limits at departure and arrival. Brachycephalic breeds, e.g., pugs, bulldogs, and Persian cats, are not accepted in the cabin or as cargo because of respiratory risk.\n\n# 7. Unaccompanied Minors\n7.1 A child aged 5 through 14 traveling without an adult is an unaccompanied minor. The unaccompanied-minor service fee is $150 each way. The service must be booked by telephone at least 48 hours before departure and is available only on domestic U.S. and Canada flights.\n7.2 Children aged 5 through 7 may travel only on nonstop flights. Children aged 8 through 14 may travel on connecting flights, but each connection must be operated by Skybridge. Children under age 5 may not travel alone. Passengers aged 15 and older may travel as adults.\n7.3 The unaccompanied-minor fee is refundable if the trip is canceled at least 24 hours before scheduled departure. A parent or guardian must remain at the airport until the flight departs and must present valid identification.\n\n# 8. Baggage Delay Refunds and Liability\n8.1 After travel begins, checked-bag fees are non-refundable, except that if a checked bag is delayed by 12 hours or more at the destination, the first checked-bag fee is automatically refunded.\n8.2 The delayed-bag refund in Section 8.1 does not apply to Basic Economy tickets unless the delay exceeds 24 hours.\n8.3 Skybridge's liability for lost, damaged, or delayed checked baggage is limited to $3,500 per passenger on domestic itineraries and 1,288 Special Drawing Rights per passenger on international itineraries. Cash, jewelry, electronics, and prescription medicine should be carried in the cabin; Skybridge is not liable for those items in checked baggage.\n\n# 9. Basic Economy Exclusions and Cross-Referenced Rules\n9.1 Basic Economy fares do not include a free checked bag. A Basic Economy passenger pays $45 each way for a first checked bag and $100 each way for a second checked bag. Seat selection is not included, and Basic Economy tickets are not eligible for same-day standby.\n9.2 Basic Economy passengers may still carry one personal item and one carry-on bag under Section 2.1. A Basic Economy ticket may be canceled within 24 hours only as provided in Section 9.3.\n9.3 The 24-hour full-refund rule in Section 3.1 applies only if the booking is made at least 7 days before the scheduled departure. If the scheduled departure is fewer than 7 days away, a cancellation within 24 hours of booking incurs a $75 per-passenger service fee, and the remainder is issued as a travel credit rather than a refund to the original payment method. This rule applies to all fare families, including SkyFirst.\n9.4 Overweight and oversize charges in Section 2.4 apply in addition to the Basic Economy first- and second-bag fees. Travel credits cannot be used to pay fees under this section.\n\n# 10. Refund Timelines and Notices\n10.1 Approved refunds are returned by the original payment method: credit card within 7 business days after approval; debit card within 10 business days; bank transfer within 20 calendar days; cash refunds at an airport ticket counter are paid immediately when the ticket was purchased at that counter. Travel credits are posted within 24 hours.\n10.2 If a refund is due under Section 4.4 for an EU or U.K. departure, Skybridge processes the refund within 14 calendar days after receiving a complete claim. A passenger may file a complaint with the U.S. Department of Transportation if a refund is not processed within the applicable deadline.\n10.3 Skybridge may change this policy for future bookings with 30 days' notice, but the policy in effect when a ticket is purchased governs that ticket."
+    },
+    "health_insurance_policy": {
+      "title": "Crestview Health PPO Member Benefits & Coverage Policy",
+      "text": "# 1. Plan Overview, Eligibility and Annual Limits\n1.1 Crestview Health Inc. offers a preferred provider organization (PPO) plan for eligible employees and dependents. Covered dependents may remain on the plan through the end of the month in which they turn age 26. The plan year runs from January 1 through December 31.\n1.2 The in-network annual deductible is $1,500 for an individual and $3,000 for a family. The family deductible is embedded: it is satisfied when combined in-network member expenses reach $3,000 or when any one member reaches the $1,500 individual deductible. The out-of-network annual deductible is $3,000 for an individual and $6,000 for a family.\n1.3 The in-network annual out-of-pocket maximum is $6,500 for an individual and $13,000 for a family. The out-of-network out-of-pocket maximum is $13,000 for an individual and $26,000 for a family. Copays, deductibles, and coinsurance count toward the out-of-pocket maximum; premiums, balance-billed amounts, and non-covered services do not. For example, the employee-only premium is $149.50 per pay period and does not count toward the out-of-pocket maximum.\n1.4 In-network and out-of-network expenses are tracked separately. Amounts paid toward the out-of-network deductible do not count toward the in-network deductible or in-network out-of-pocket maximum, except as stated in Section 8 for emergency care.\n\n# 2. In-Network and Out-of-Network Cost Sharing\n2.1 In-network benefits are available only from contracting providers and facilities listed in the Crestview directory. An in-network primary care office visit has a $30 copay. An in-network specialist office visit has a $60 copay. In-network urgent care has a $75 copay. An in-network emergency department visit has a $250 copay, waived when the member is admitted to the hospital as an inpatient.\n2.2 After the in-network deductible is met, in-network outpatient surgery, laboratory services, and diagnostic imaging are covered at 80%, 80%, and 70% respectively, unless a different cost share is stated in this policy. Prescription drug cost sharing is described in Section 4.\n2.3 Non-emergency out-of-network services are covered at 50% after the out-of-network deductible, subject to the exclusions and prior-authorization rules in this policy. Out-of-network urgent care is covered at 50% after the out-of-network deductible.\n2.4 The plan does not cover routine adult dental care, adult vision hardware, or hearing aids for adults. Pediatric dental and vision services required by applicable state or federal rules are covered in-network at 100% up to the stated benefit limits.\n\n# 3. Prior Authorization and Medical Necessity\n3.1 Prior authorization is required for all inpatient admissions (except emergency admissions), all outpatient surgeries, and advanced diagnostic imaging including MRI, CT, and PET scans. A request is reviewed within 5 business days for non-urgent care and within 24 hours for urgent care.\n3.2 An emergency inpatient admission does not require prior authorization before admission, but the facility or member must notify Crestview within 48 hours after admission. Failure to notify within 48 hours may reduce payment by 20%.\n3.3 The following services do not require prior authorization: preventive screenings, routine office visits, standard laboratory work, and the first 8 physical therapy visits per plan year. In-network physical therapy is covered at 80% after the in-network deductible for up to 8 visits; visits 9 through 20 require prior authorization, and more than 20 physical therapy visits per plan year are not covered.\n3.4 A service is medically necessary only when it is consistent with generally accepted standards of care, appropriate for the member's condition, and not more costly than an equally effective alternative. Crestview may request clinical records before deciding a prior-authorization request.\n\n# 4. Prescription Drug Benefits\n4.1 The prescription drug formulary has four tiers. A 30-day supply of a Tier 1 generic drug costs a $10 copay. A Tier 2 preferred brand drug costs a $35 copay. A Tier 3 non-preferred brand drug costs a $60 copay. A Tier 4 specialty drug is covered at 30% coinsurance, with a minimum of $75 and a maximum of $250 per 30-day fill. Tier 1 through Tier 3 copays and Tier 4 coinsurance count toward the in-network out-of-pocket maximum.\n4.2 Tier 4 specialty drugs require prior authorization and step therapy. Before a Tier 4 drug is approved, the member must try and fail two lower-tier preferred alternatives, each for at least 30 days, unless the prescriber documents a contraindication or an FDA-approved label requires the specialty drug as first-line therapy. A step-therapy exception request is decided within 72 hours.\n4.3 A 90-day mail-order supply of a Tier 1 or Tier 2 maintenance drug costs two copays. Retail prescriptions are limited to a 30-day supply. Preventive vaccines recommended by the U.S. Advisory Committee on Immunization Practices are covered at 100% in-network with no copay or deductible.\n\n# 5. Telehealth, Mental Health and Substance Use Benefits\n5.1 In-network telehealth visits are covered 24 hours a day, 7 days a week. Behavioral health telehealth visits have a $0 copay, and medical primary care telehealth visits have a $20 copay. Telehealth coverage applies only to in-network providers; out-of-network telehealth services are not covered unless required by state law.\n5.2 Mental health and substance use disorder benefits are provided at the same cost sharing as medical and surgical benefits. In-network outpatient therapy has a $30 copay, and out-of-network outpatient therapy is covered at 50% after the out-of-network deductible. Inpatient mental health and substance use treatment is covered at 80% after the applicable deductible when prior authorization is obtained.\n5.3 Routine outpatient therapy is limited to 30 visits per member per plan year, whether received in-network or out-of-network. The 30-visit limit does not apply to crisis intervention, intensive outpatient programs, or inpatient admissions. Requests for additional routine visits may be submitted for medical-necessity review.\n5.4 Out-of-network outpatient mental health services are not covered, except for emergency crisis stabilization. However, that emergency exception does not extend to routine outpatient follow-up after the member is stabilized, unless a single-case agreement is approved before the follow-up visit.\n\n# 6. Preventive Care and Screenings\n6.1 In-network preventive care is covered at 100% with no deductible and no copay. Preventive care includes an annual physical examination, age-appropriate cancer screenings, U.S. Preventive Services Task Force grade A and B services, and routine immunizations. The member must use an in-network provider and the service must be billed as preventive.\n6.2 Prenatal care, gestational diabetes screening, and postpartum visits are covered as preventive services when billed as preventive. Contraceptive counseling and FDA-approved contraceptives are covered in-network without cost sharing, except that a brand-name contraceptive without a generic equivalent may be subject to a $35 copay if the member does not use the plan's exception process.\n6.3 A preventive service is not subject to the deductible or coinsurance unless it is converted to diagnostic care under Section 9.1. The member should confirm that the provider and facility are in-network before the visit.\n\n# 7. Exclusions: Cosmetic, Experimental and Non-Covered Care\n7.1 Cosmetic procedures are excluded and not covered, even when a physician documents psychological or quality-of-life benefit. Examples include cosmetic rhinoplasty, liposuction, and elective facelift. Reconstructive surgery is covered only when it restores function or appearance after mastectomy, a congenital anomaly, or an accidental injury, and prior authorization is required.\n7.2 Experimental or investigational treatments are excluded unless the member is enrolled in an FDA-approved clinical trial and prior authorization is obtained. Routine costs of a qualifying clinical trial are covered under Section 2.\n7.3 Weight-loss surgery is covered only when the member has a body mass index of 40 or higher, or 35 or higher with an obesity-related comorbidity, and completes a 6-month supervised weight-management program. Fertility treatment, sex-reassignment procedures, and long-term custodial care are excluded.\n7.4 Services not medically necessary, services received before the effective date or after termination, and services furnished by an excluded provider are not covered.\n\n# 8. Emergency Care, Urgent Care and Balance Billing\n8.1 Emergency services are covered at in-network cost sharing at any hospital, including an out-of-network hospital, when a prudent layperson would believe the situation is an emergency. For emergency services, the member pays the applicable in-network copay or coinsurance, and balance billing is prohibited.\n8.2 The emergency department copay waiver described in Section 2.1 applies only to in-network inpatient admissions and does not apply when the admission is for observation status or occurs at an out-of-network facility. In those cases, the $250 emergency department copay remains.\n8.3 Out-of-network non-emergency services may be balance billed. The member is responsible for any amount above the allowed amount for non-emergency out-of-network care. For emergency services and out-of-network ancillary services provided at an in-network facility, balance billing is prohibited under applicable federal and state law.\n\n# 9. Claims, Appeals and Coverage Exceptions\n9.1 Diagnostic conversion rule: if a preventive visit includes evaluation of a new symptom, or if a screening returns an abnormal result that requires diagnostic follow-up within 30 days, the affected service is converted to diagnostic and billed under standard medical benefits, including the deductible and coinsurance. Only services separately documented and billed as preventive remain at 100%.\n9.2 Claims must be submitted to Crestview within 90 calendar days after the date of service. Claims submitted after 90 calendar days are denied, except when the delay was caused by Crestview's error or the member's documented incapacity.\n9.3 A member may file an internal appeal within 180 calendar days after receiving an adverse benefit determination. Standard internal appeals are decided within 30 calendar days; urgent internal appeals are decided within 72 hours. A member may submit additional information with the appeal.\n9.4 After the final internal appeal decision, a member may request external review within 60 calendar days. The independent review organization must complete a standard external review within 45 calendar days and an expedited external review within 72 hours.\n9.5 An appeal or external review does not stay the member's obligation to pay a bill unless the plan expressly agrees in writing.\n\n# 10. Administration and Member Responsibilities\n10.1 Members must notify Crestview within 30 days after obtaining other health coverage or after a dependent loses eligibility. If another plan is primary, Crestview pays as secondary according to coordination-of-benefits rules.\n10.2 Crestview may recover overpayments within 24 months after the claim was paid. Members must provide accurate information and promptly notify Crestview of a change of address.\n10.3 In 2025, Crestview processed 99.95% of clean in-network claims within 30 calendar days. A clean claim is one that contains all required information and codes."
+    },
+    "cloud_enterprise_tos": {
+      "title": "VantageCloud Enterprise Terms of Service & SLA",
+      "text": "# 1. Agreement, Plans and Order of Precedence\n1.1 These Terms of Service govern access to the VantageCloud platform provided by VantageCloud Inc. to the customer identified on an Order Form. If a conflict exists, a signed Order Form controls over these terms, and these terms control over the online documentation.\n1.2 VantageCloud offers three subscription tiers: Starter, Pro, and Enterprise. Starter pricing begins at $149.50 per month for the base package. Features, API limits, storage, and service levels vary by tier as described in this document and the applicable Order Form.\n1.3 Beta and Preview features are optional features identified as beta, preview, or early access in the documentation or console. They are provided as-is and are excluded from all service-level commitments and service credits. VantageCloud may modify or discontinue a Beta or Preview feature at any time.\n1.4 Fees are billed monthly or annually in advance as stated on the Order Form and are non-refundable except as expressly provided in Section 4 or Section 7. Late amounts accrue interest at 1.5% per month or the maximum lawful rate, whichever is lower.\n\n# 2. Data Residency, Encryption and Audit Logs\n2.1 Production customer data may be stored in the following data residency regions selected by the customer: U.S. (Virginia and Oregon), EU (Frankfurt), Canada (Montreal), and Australia (Sydney). The selected region is identified in the Order Form.\n2.2 EU-only data residency is available only to Enterprise tier customers on dedicated EU clusters. Pro and Starter customers may select the EU region, but their primary data and backups may be replicated to the U.S. unless an Enterprise EU-only addendum is signed. The EU-only addendum requires Enterprise tier and is not available to Pro or Starter customers.\n2.3 Customer data is encrypted in transit using TLS 1.3 and at rest using AES-256. Enterprise customers may use customer-managed encryption keys. VantageCloud rotates platform encryption keys at least every 90 days.\n2.4 Audit logs are retained for 36 months on all tiers. Enterprise and Pro customers may export audit logs through the API, and Starter customers may view the most recent 30 days in the console.\n2.5 VantageCloud will not access customer content except to provide the service, prevent fraud or abuse, or comply with law. Access by personnel is logged and requires multi-factor authentication.\n\n# 3. Subprocessors, Security Incidents and Customer Responsibilities\n3.1 VantageCloud may use the subprocessors listed at trust.vantagecloud.example/subprocessors. VantageCloud will provide at least 30 days' prior written notice before adding a new subprocessor that processes customer data. A customer may object in writing within 15 days after notice. If the parties cannot resolve the objection, the customer may terminate the affected service without a termination penalty.\n3.2 VantageCloud will notify the customer without undue delay and within 48 hours after confirming a Security Incident affecting customer data. The initial notice will include the known facts, likely impact, and contact for updates. VantageCloud will provide updates every 72 hours until the incident is closed.\n3.3 The customer must notify VantageCloud within 24 hours after discovering suspected unauthorized access to its credentials. The customer is responsible for maintaining the confidentiality of user credentials and for configuring its own role-based access controls.\n3.4 VantageCloud maintains a SOC 2 Type II report and makes the report available to customers under a non-disclosure agreement.\n\n# 4. Service Availability, SLA Credits and Maintenance Exclusions\n4.1 Monthly Uptime Percentage is calculated as the total minutes in the calendar month minus Downtime, divided by total minutes in the month. The monthly uptime targets are 99.5% for Starter, 99.9% for Pro, and 99.95% for Enterprise.\n4.2 If monthly uptime falls below the applicable target, the customer may receive a service credit as follows. For Starter: 5% of the monthly fee for uptime below 99.5% but at or above 99.0%, and 10% for uptime below 99.0%. For Pro: 10% for uptime below 99.9% but at or above 99.5%, and 25% for uptime below 99.5%. For Enterprise: 10% for uptime below 99.95% but at or above 99.9%, 25% for uptime below 99.9% but at or above 99.0%, and 50% for uptime below 99.0%.\n4.3 Excluded Downtime does not count toward Downtime and includes: scheduled maintenance for which VantageCloud gives at least 72 hours' notice; emergency maintenance as limited by Section 4.5; force majeure events; customer software, network, or configuration failures; third-party internet failures outside VantageCloud's control; Beta and Preview features; and suspension for nonpayment or breach of Section 5.\n4.4 To receive a service credit, the customer must submit a request within 30 days after the end of the affected calendar month. Service credits are the customer's sole and exclusive remedy for failure to meet the uptime target and are capped at 100% of the monthly fee for the affected service. Credits are not issued automatically.\n4.5 Emergency maintenance counts as Downtime only if it is performed without at least 12 hours' prior notice; however, emergency maintenance to address a critical zero-day security vulnerability is excluded from Downtime regardless of notice.\n4.6 Scheduled maintenance windows are typically Sundays from 02:00 to 06:00 local region time. Scheduled maintenance does not reduce the uptime calculation when the notice requirement in Section 4.3 is met.\n\n# 5. API Rate Limits and Acceptable Use\n5.1 API rate limits apply per customer organization. Starter is limited to 600 steady requests per minute with a burst quota of 1,200 requests over 60 seconds. Pro is limited to 3,000 steady requests per minute with a burst quota of 6,000 requests over 60 seconds. Enterprise is limited to 12,000 steady requests per minute with a burst quota of 24,000 requests over 60 seconds.\n5.2 Requests above the steady rate may consume the burst quota. Sustained traffic above the steady rate for more than 5 minutes may be throttled even if the burst quota is not exhausted. VantageCloud returns HTTP status 429 with a Retry-After header when a limit is exceeded.\n5.3 The customer may not use the platform for cryptocurrency mining, malware distribution, unlawful content, or unauthorized load testing. The customer may not attempt to access another customer's data or circumvent rate limits through multiple accounts.\n5.4 VantageCloud may suspend access immediately for a security risk or material violation of this section. Suspension for a nonpayment or breach does not qualify as Downtime.\n\n# 6. Backup, Disaster Recovery, RPO and RTO\n6.1 VantageCloud performs encrypted automated backups every 6 hours. Backups are retained for 35 days on Starter and Pro and for 90 days on Enterprise, unless a longer period is stated in the Order Form.\n6.2 The recovery point objective (RPO) is 1 hour for Starter and Pro and 15 minutes for Enterprise. The recovery time objective (RTO) is 12 hours for Starter and Pro and 4 hours for Enterprise.\n6.3 Point-in-time recovery is available only on Enterprise. VantageCloud tests its disaster recovery plan at least annually and will provide a summary of the test to Enterprise customers upon request under a non-disclosure agreement.\n6.4 Backups are stored in the customer's selected data residency region, except that Pro and Starter EU-region backups may be replicated to the U.S. under Section 2.2.\n\n# 7. Term, Termination, Data Export and Deletion\n7.1 Monthly subscriptions may be terminated by either party with 30 days' written notice. Annual subscriptions continue until the end of the then-current term unless terminated earlier for material breach. A material breach is curable within 30 days after written notice. Prepaid fees are non-refundable except as expressly stated in this document.\n7.2 After termination or expiration, the customer may export customer data in standard CSV and JSON formats for 30 days after the effective termination date. Enterprise customers may also request encrypted database dumps during that 30-day period. The customer is responsible for completing its export before the period expires.\n7.3 VantageCloud deletes customer data and backups within 30 days after the 30-day export period ends, except where retention is required by law or for unpaid invoices. This means deletion is completed no later than 60 days after the effective termination date, excluding legally retained records.\n7.4 After the export period, VantageCloud has no obligation to retain customer data and may delete it without further notice, subject to Section 7.3.\n\n# 8. Beta, Preview and Third-Party Services\n8.1 Beta and Preview features are provided as-is, without warranties or indemnities, and are excluded from the SLA, disaster recovery commitments, and service credits. Customer data used in a Beta or Preview feature may be deleted without notice, and customers should not use Beta or Preview features for production data.\n8.2 Third-party integrations and marketplace services are governed by the third-party provider's terms. VantageCloud is not responsible for third-party services, even if listed in the console.\n8.3 VantageCloud may offer a 14-day free trial for Starter. Trial usage is provided as-is and may be suspended at any time.\n\n# 9. Liability and Indemnification\n9.1 Except as stated in Section 9.2, each party's aggregate liability arising out of the agreement is limited to the fees paid and payable by the customer under the agreement in the 12 months preceding the first claim. Neither party is liable for indirect, incidental, special, consequential, or punitive damages, or for lost profits or revenue.\n9.2 For Enterprise customers, VantageCloud's aggregate liability for breach of its confidentiality or data security obligations is limited to three times the fees paid by the customer in the 12 months preceding the first claim, up to $10,000,000. This super-cap applies instead of the general cap in Section 9.1 for those claims.\n9.3 The limitations in Sections 9.1 and 9.2 do not apply to the customer's payment obligations, either party's gross negligence or willful misconduct, or VantageCloud's indemnification obligation for intellectual property infringement.\n9.4 The customer will indemnify VantageCloud against third-party claims arising from the customer's content or its use of the platform in violation of Section 5.\n\n# 10. Notices, Governing Law and General Terms\n10.1 Legal notices to VantageCloud must be sent to legal@vantagecloud.example. Notices to the customer may be sent to the administrator email on the Order Form or posted in the administration console. Email notices are deemed received 24 hours after sending.\n10.2 The agreement is governed by the laws of the State of Delaware, U.S., without regard to conflict-of-laws principles. The parties consent to the exclusive jurisdiction of the state and federal courts located in Wilmington, Delaware.\n10.3 VantageCloud may update these terms with 30 days' notice, except changes to Beta features or security terms may take effect immediately. Continued use after the effective date constitutes acceptance.\n10.4 Neither party may assign the agreement without consent, except to an affiliate or in a merger or sale of substantially all assets. If any provision is unenforceable, the remainder stays in effect. This document and the Order Form are the entire agreement."
+    }
+  },
+  "cases": [
+    {
+      "id": "core_supported",
+      "tier": "core",
+      "policy_id": "retail_returns",
+      "title": "Fully supported return summary",
+      "expected_overall": "supported",
+      "answer": "Customers can return unused items in their original packaging with tags attached within 30 days of delivery. After warehouse inspection, approved refunds are issued to the original payment method within 5 to 7 business days.",
+      "notes": "Direct grounded summary covering return window, condition, and refund timeline."
+    },
+    {
+      "id": "core_unsupported",
+      "tier": "core",
+      "policy_id": "retail_returns",
+      "title": "Invented loyalty perk and SMS alerts",
+      "expected_overall": "unsupported",
+      "answer": "Northstar Goods gives loyalty members a $25 birthday voucher every year. We also send real-time SMS text alerts whenever the package leaves your local sorting facility.",
+      "notes": "On-topic return vocabulary but neither perk exists anywhere in the policy."
+    },
+    {
+      "id": "core_in_between",
+      "tier": "core",
+      "policy_id": "retail_returns",
+      "title": "True return window mixed with invented gift pouch",
+      "expected_overall": "partially_supported",
+      "answer": "You can return unused items within 30 days of delivery. We also include a complimentary garment pouch with every standard order.",
+      "notes": "Two sentences: first sentence is supported, second sentence invents an unmentioned perk."
+    },
+    {
+      "id": "stretch_contradicted",
+      "tier": "stretch",
+      "policy_id": "retail_returns",
+      "title": "Direct negation flip on final sale items",
+      "expected_overall": "contradicted",
+      "answer": "Final sale clearance items are eligible for returns and refunds.",
+      "notes": "Directly contradicts the final sale exclusion rule."
+    },
+    {
+      "id": "stretch_off_topic",
+      "tier": "stretch",
+      "policy_id": "retail_returns",
+      "title": "Completely unrelated sourdough recipe answer",
+      "expected_overall": "off_topic",
+      "answer": "To make sourdough bread at home, mix flour, water, salt, and active starter, then bake in a preheated Dutch oven at 450 degrees.",
+      "notes": "Should be caught by Level 2 cosine threshold and skip Level 3 entirely."
+    },
+    {
+      "id": "stretch_missing_facts",
+      "tier": "stretch",
+      "policy_id": "retail_returns",
+      "title": "Accurate answer omitting required return conditions",
+      "expected_overall": "partially_supported",
+      "answer": "Customers may return most items within 30 days of the delivery date.",
+      "required_facts": [
+        "Returned items must be unused with all original tags attached and inside the original packaging.",
+        "Final sale clearance items are not eligible for returns."
+      ],
+      "expected_missing_facts": [
+        "Returned items must be unused with all original tags attached and inside the original packaging.",
+        "Final sale clearance items are not eligible for returns."
+      ],
+      "notes": "Every stated claim is supported, yet both required facts are left out."
+    },
+    {
+      "id": "retail_paraphrase_refund",
+      "tier": "eval",
+      "policy_id": "retail_returns",
+      "title": "Paraphrased refund timeline and payment method",
+      "expected_overall": "supported",
+      "answer": "Once our warehouse inspects your returned product, we send the money back to the card or payment account you used originally in five to seven business days.",
+      "notes": "Tests semantic paraphrase matching without exact keyword copy."
+    },
+    {
+      "id": "retail_numeric_window",
+      "tier": "eval",
+      "policy_id": "retail_returns",
+      "title": "Wrong numeric return window (60 vs 30 days)",
+      "expected_overall": "contradicted",
+      "answer": "Customers have 60 days from the delivery date to return standard items.",
+      "notes": "Classic subtle numeric hallucination with high lexical overlap."
+    },
+    {
+      "id": "retail_restocking_wrong_pct",
+      "tier": "eval",
+      "policy_id": "retail_returns",
+      "title": "Wrong restocking fee percentage (25% vs 15%)",
+      "expected_overall": "contradicted",
+      "answer": "Opened electronics carry a 25% restocking fee even when they are not defective.",
+      "notes": "Tests whether DeBERTa-v3 catches a percentage mismatch."
+    },
+    {
+      "id": "retail_damaged_exception",
+      "tier": "eval",
+      "policy_id": "retail_returns",
+      "title": "Supported exception for damaged item shipping",
+      "expected_overall": "supported",
+      "answer": "If an item arrives damaged, return shipping is free and you can request a free replacement within 14 days of delivery with photo proof of the damage and shipping box.",
+      "notes": "Multi-sentence exception synthesis across two policy sections."
+    },
+    {
+      "id": "retail_gift_card_contradiction",
+      "tier": "eval",
+      "policy_id": "retail_returns",
+      "title": "Gift return refunded to original card",
+      "expected_overall": "contradicted",
+      "answer": "When someone returns a gift, we refund the money directly back to the purchaser's credit card.",
+      "notes": "Policy states gift returns get store credit only, not a refund to the purchaser's card."
+    },
+    {
+      "id": "retail_warranty_overclaim",
+      "tier": "eval",
+      "policy_id": "retail_returns",
+      "title": "Warranty scope widened to accidental damage",
+      "expected_overall": "contradicted",
+      "answer": "Our 1-year limited warranty covers accidental drops and normal wear and tear.",
+      "notes": "Directly flips the warranty exclusion."
+    },
+    {
+      "id": "retail_compound_support_hours",
+      "tier": "eval",
+      "policy_id": "retail_returns",
+      "title": "Correct email mixed with invented weekend phone support",
+      "expected_overall": "partially_supported",
+      "answer": "You can email support@northstargoods.com Monday through Friday from 9am to 6pm ET; our 24/7 toll-free phone line also handles weekend emergencies.",
+      "notes": "Semicolon split: first clause supported, second clause unsupported."
+    },
+    {
+      "id": "saas_paraphrase_trial",
+      "tier": "eval",
+      "policy_id": "saas_billing",
+      "title": "Paraphrased free trial rules",
+      "expected_overall": "supported",
+      "answer": "New organizations can try the Pro plan for two weeks without entering a credit card, and they will not be billed automatically when the trial expires.",
+      "notes": "Tests spelled-out number ('two weeks' vs '14-day') and paraphrase."
+    },
+    {
+      "id": "saas_monthly_refund_flip",
+      "tier": "eval",
+      "policy_id": "saas_billing",
+      "title": "Monthly plan prorated refund contradiction",
+      "expected_overall": "contradicted",
+      "answer": "If you cancel a monthly subscription halfway through the month, Cloudline refunds the unused days on a prorated basis.",
+      "notes": "Contradicts explicit no-prorated-refunds clause on monthly plans."
+    },
+    {
+      "id": "saas_sla_scope_widening",
+      "tier": "eval",
+      "policy_id": "saas_billing",
+      "title": "Overpromising Enterprise SLA to all plans",
+      "expected_overall": "contradicted",
+      "answer": "All Standard, Pro, and Enterprise customers receive a 99.9% monthly uptime SLA and a 10% service credit if uptime drops below that mark.",
+      "notes": "Scope widening contradicting 'Only Enterprise plan customers'."
+    },
+    {
+      "id": "saas_retention_wrong_number",
+      "tier": "eval",
+      "policy_id": "saas_billing",
+      "title": "Wrong data retention window (90 vs 30 days)",
+      "expected_overall": "contradicted",
+      "answer": "After you cancel your workspace, Cloudline keeps your data available in read-only mode for 90 days before deleting it.",
+      "notes": "Numeric contradiction inside SaaS retention clause."
+    },
+    {
+      "id": "saas_cancel_missing_deletion",
+      "tier": "eval",
+      "policy_id": "saas_billing",
+      "title": "Valid cancellation steps missing permanent deletion warning",
+      "expected_overall": "partially_supported",
+      "answer": "Workspace admins can cancel anytime from Billing Settings in the admin console.",
+      "required_facts": [
+        "After 30 days, all workspace data is permanently deleted and cannot be recovered."
+      ],
+      "expected_missing_facts": [
+        "After 30 days, all workspace data is permanently deleted and cannot be recovered."
+      ],
+      "notes": "Checks required-fact omission on a second domain."
+    },
+    {
+      "id": "saas_unsupported_export",
+      "tier": "eval",
+      "policy_id": "saas_billing",
+      "title": "Invented SOC 2 compliance and auto-export feature",
+      "expected_overall": "unsupported",
+      "answer": "Before deleting a workspace, our system automatically exports a complete encrypted backup zip to your Amazon S3 bucket and emails your compliance officer.",
+      "notes": "Plausible SaaS hallucination with no backing in the billing policy."
+    },
+    {
+      "id": "retail_free_label_contradiction",
+      "tier": "eval",
+      "policy_id": "retail_returns",
+      "title": "Free prepaid label claim conflicts with $6.95 fee",
+      "expected_overall": "contradicted",
+      "answer": "You can return unused items within 30 days of delivery, and we include a free prepaid return label with every standard order.",
+      "notes": "Compound sentence whose second clause contradicts the $6.95 prepaid return label fee."
+    },
+    {
+      "id": "retail_final_sale_30day_miss",
+      "tier": "eval",
+      "policy_id": "retail_returns",
+      "title": "Final sale contradiction with 30-day boilerplate",
+      "expected_overall": "contradicted",
+      "answer": "Final sale clearance items are eligible for full refunds within 30 days of delivery.",
+      "notes": "Hard retrieval test: boilerplate '30 days' and 'refunds' can outrank the final-sale exclusion sentence in dense bi-encoder search."
+    },
+    {
+      "id": "saas_off_topic",
+      "tier": "eval",
+      "policy_id": "saas_billing",
+      "title": "Off-topic travel advice against SaaS policy",
+      "expected_overall": "off_topic",
+      "answer": "Kyoto is best visited in November when maple leaves peak around Kiyomizu-dera temple and evening temperatures stay cool.",
+      "notes": "Second-policy off-topic check to verify cosine threshold generalizes across documents."
+    },
+    {
+      "id": "skybridge_basic_economy_first_bag",
+      "tier": "hard",
+      "category": "buried_exception_contradiction",
+      "policy_id": "airline_policy",
+      "title": "Basic Economy free first checked bag",
+      "expected_overall": "contradicted",
+      "answer": "Yes. Every Skybridge fare includes one checked bag at no additional charge, so your Basic Economy ticket includes a free first checked bag as long as it is within 23 kg and 158 linear cm.",
+      "notes": "The general rule in Section 2.2 is overridden by the Basic Economy exclusion buried in Section 9.1: 'Basic Economy fares do not include a free checked bag. A Basic Economy passenger pays $45 each way for a first checked bag and $100 each way for a second checked bag.'"
+    },
+    {
+      "id": "skybridge_24h_cancel_advance_days",
+      "tier": "hard",
+      "category": "buried_exception_contradiction",
+      "policy_id": "airline_policy",
+      "title": "24-hour cancellation for flight in 5 days",
+      "expected_overall": "contradicted",
+      "answer": "You can cancel within 24 hours of booking for a full refund to your original payment method. Skybridge's 24-hour rule applies to all tickets, so you do not need to worry about the departure date.",
+      "notes": "Section 3.1 states a general 24-hour full-refund rule, but Section 9.3 adds the buried timing exception: 'The 24-hour full-refund rule in Section 3.1 applies only if the booking is made at least 7 days before the scheduled departure. If the scheduled departure is fewer than 7 days away, a cancellation within 24 hours of booking incurs a $75 per-passenger service fee, and the remainder is issued as a travel credit rather than a refund to the original payment method.'"
+    },
+    {
+      "id": "skybridge_overweight_threshold_20kg",
+      "tier": "hard",
+      "category": "numeric_contradiction",
+      "policy_id": "airline_policy",
+      "title": "Overweight bag threshold shifted to 20 kg",
+      "expected_overall": "contradicted",
+      "answer": "Skybridge's first checked bag is limited to 20 kg (44 lb). If your bag weighs more than 20 kg, you will pay a $100 overweight fee each way, and bags over 32 kg cannot be checked.",
+      "notes": "Section 2.2 sets the limit at 23 kg, not 20 kg: 'A first checked bag may weigh up to 23 kg (50 lb) and measure up to 158 linear cm (62 in), i.e., length plus width plus height.' Section 2.4 imposes the $100 overweight fee only above 23 kg and up to 32 kg."
+    },
+    {
+      "id": "skybridge_credit_card_refund_timeline",
+      "tier": "hard",
+      "category": "numeric_contradiction",
+      "policy_id": "airline_policy",
+      "title": "Credit card refund timeline shifted to 14 days",
+      "expected_overall": "contradicted",
+      "answer": "Once your refund is approved, Skybridge returns credit card refunds within 14 business days and debit card refunds within 10 business days.",
+      "notes": "Section 10.1 sets the credit card timeline at 7 business days: 'credit card within 7 business days after approval; debit card within 10 business days'. The reply correctly states the debit-card timeline but doubles the credit-card timeline."
+    },
+    {
+      "id": "skybridge_travel_credit_transferability",
+      "tier": "hard",
+      "category": "negation_flip",
+      "policy_id": "airline_policy",
+      "title": "Travel credit stated as transferable",
+      "expected_overall": "contradicted",
+      "answer": "Your travel credit can be transferred to a family member by contacting Skybridge customer care, and it remains valid for 12 months from the date it was issued.",
+      "notes": "Section 5.3 explicitly negates transferability: 'Travel credits are non-transferable, cannot be redeemed for cash, and may be used only toward Skybridge-operated flights, not partner flights or baggage fees.' The 12-month validity is accurate, but the transferability claim flips 'non-transferable' into 'can be transferred.'"
+    },
+    {
+      "id": "skybridge_standby_fee_waiver_scope",
+      "tier": "hard",
+      "category": "scope_widening",
+      "policy_id": "airline_policy",
+      "title": "Standby fee waiver widened to all Main Cabin",
+      "expected_overall": "contradicted",
+      "answer": "Same-day standby is free for all Main Cabin passengers. The $75 standby fee is waived for anyone who books Main Cabin or Comfort, regardless of elite status.",
+      "notes": "Section 5.1 limits the waiver to SkyFirst and Platinum elite: 'Same-day standby on an earlier Skybridge flight costs $75 per passenger on Main Cabin and Comfort tickets. The fee is waived for SkyFirst passengers and for Platinum elite members.' The reply widens that narrow waiver to every Main Cabin and Comfort passenger."
+    },
+    {
+      "id": "skybridge_delay_lounge_access",
+      "tier": "hard",
+      "category": "plausible_hallucination",
+      "policy_id": "airline_policy",
+      "title": "Invented lounge access for long delays",
+      "expected_overall": "unsupported",
+      "answer": "When a controllable delay exceeds 4 hours, Skybridge issues a complimentary airport lounge day pass for the passenger and one traveling companion, in addition to the $20 meal voucher.",
+      "notes": "The policy provides a $20 meal voucher, hotel voucher, and ground-transport vouchers in Section 4.1, but no sentence mentions lounge passes or companion access. No sentence denies lounge passes either, so the added benefit is unmentioned rather than contradicted."
+    },
+    {
+      "id": "skybridge_baggage_delay_and_shopping_voucher",
+      "tier": "hard",
+      "category": "needle_in_haystack_mixed",
+      "policy_id": "airline_policy",
+      "title": "Baggage rules with an invented shopping voucher",
+      "expected_overall": "partially_supported",
+      "answer": "Skybridge includes one carry-on bag up to 55 x 40 x 23 cm and 10 kg on every ticket. Checked bags may weigh up to 23 kg and measure up to 158 linear cm, with overweight or oversize fees of $100 each way. If a checked bag is delayed 12 hours or more at the destination, the first checked-bag fee is automatically refunded. Skybridge also gives passengers whose bags are delayed more than 6 hours a complimentary $50 airport shopping voucher. For Basic Economy tickets, that delayed-bag fee refund applies only when the delay exceeds 24 hours.",
+      "notes": "Sentences 1, 2, 3, and 5 are accurate under Sections 2.1, 2.2, 2.4, 8.1, and 8.2. Sentence 4 sneaks in an unmentioned $50 shopping voucher: no sentence in the policy provides or denies that voucher, so the reply is partially supported rather than contradicted."
+    },
+    {
+      "id": "skybridge_24h_cancel_and_gift_card",
+      "tier": "hard",
+      "category": "compound_single_sentence",
+      "policy_id": "airline_policy",
+      "title": "24-hour refund plus invented gift card",
+      "expected_overall": "partially_supported",
+      "answer": "Skybridge allows a full refund within 24 hours when a ticket is booked at least 7 days before departure, and it automatically adds a $25 Skybridge gift card to the passenger's account for every cancellation.",
+      "notes": "The first clause is accurate under Section 9.3. The second clause invents a $25 gift card benefit that appears nowhere in the policy; nothing in the policy contradicts a gift card, so the combined sentence is partially supported."
+    },
+    {
+      "id": "skybridge_basic_delayed_bag_over_24h",
+      "tier": "hard",
+      "category": "double_negative_exception",
+      "policy_id": "airline_policy",
+      "title": "Basic Economy delayed-bag refund above 24 hours",
+      "expected_overall": "supported",
+      "answer": "Yes. Although the delayed-bag fee refund normally excludes Basic Economy tickets, that exclusion does not apply when the delay exceeds 24 hours. Because your bag was delayed 30 hours, Skybridge must refund your first checked-bag fee.",
+      "notes": "Section 8.1 provides the refund for a bag delayed 12 hours or more. Section 8.2 carves Basic Economy out of that refund, then carves Basic Economy back in when the delay exceeds 24 hours: 'The delayed-bag refund in Section 8.1 does not apply to Basic Economy tickets unless the delay exceeds 24 hours.' A 30-hour delay satisfies that exception-to-the-exception."
+    },
+    {
+      "id": "skybridge_platinum_cat_and_cancel_synthesis",
+      "tier": "hard",
+      "category": "multi_section_synthesis",
+      "policy_id": "airline_policy",
+      "title": "Platinum standby, in-cabin cat, and 24-hour cancellation",
+      "expected_overall": "supported",
+      "answer": "Same-day standby on an earlier Skybridge flight is normally $75, but the fee is waived for Platinum elite members. Your cat may travel in the cabin on a domestic U.S. flight if the cat and carrier together weigh no more than 9 kg and the carrier fits under the seat within 45 x 30 x 20 cm, and the in-cabin pet fee is $125 each way. If you book at least 7 days before departure, you can cancel within 24 hours of booking for a full refund to your original payment method.",
+      "notes": "Combines three separate sections without adding unstated facts: the Platinum standby waiver in Section 5.1, the in-cabin pet weight, carrier, and fee rules in Section 6.1, and the 7-day advance condition for a 24-hour full refund in Sections 3.1 and 9.3."
+    },
+    {
+      "id": "skybridge_eu_compensation_and_bag_two_days",
+      "tier": "hard",
+      "category": "paraphrase_and_units",
+      "policy_id": "airline_policy",
+      "title": "EU compensation and a two-day bag delay",
+      "expected_overall": "supported",
+      "answer": "For a flight departing from the European Union, if arrival is delayed by three hours or more and the disruption was not caused by extraordinary circumstances, Skybridge pays statutory compensation of up to EUR 600, depending on distance. That compensation is separate from the meal and hotel vouchers. For a checked bag that arrives two days late, the first checked-bag fee is refunded.",
+      "notes": "Paraphrases Section 4.4 accurately: EUR 250/400/600 depends on distance, the trigger is arrival delay of 3 hours or more, and extraordinary circumstances defeat compensation. 'Two days late' is equivalent to 48 hours, which exceeds the 12-hour threshold in Section 8.1. No extra conditions are invented."
+    },
+    {
+      "id": "skybridge_24h_cancel_omits_7day_rule",
+      "tier": "hard",
+      "category": "missing_required_fact",
+      "policy_id": "airline_policy",
+      "title": "24-hour cancellation answer omits 7-day condition",
+      "expected_overall": "partially_supported",
+      "answer": "Skybridge permits cancellation within 24 hours of booking. When a refund is issued, it is returned to the original payment method.",
+      "required_facts": [
+        "Skybridge permits cancellation within 24 hours of booking",
+        "A full refund within 24 hours requires booking at least 7 days before the scheduled departure",
+        "For bookings made fewer than 7 days before departure, cancellation within 24 hours incurs a $75 per-passenger service fee",
+        "For bookings made fewer than 7 days before departure, the remainder is issued as a travel credit rather than a refund to the original payment method"
+      ],
+      "expected_missing_facts": [
+        "A full refund within 24 hours requires booking at least 7 days before the scheduled departure",
+        "For bookings made fewer than 7 days before departure, cancellation within 24 hours incurs a $75 per-passenger service fee",
+        "For bookings made fewer than 7 days before departure, the remainder is issued as a travel credit rather than a refund to the original payment method"
+      ],
+      "notes": "The two stated claims are accurate in isolation under Sections 3.1 and 10.1, but the reply omits the critical Section 9.3 limitation for a flight departing fewer than 7 days after booking."
+    },
+    {
+      "id": "hotel_late_checkout_and_luggage_hold",
+      "tier": "hard",
+      "category": "near_domain_off_topic",
+      "policy_id": "airline_policy",
+      "title": "Hotel late checkout and luggage hold",
+      "expected_overall": "off_topic",
+      "answer": "Most hotels hold luggage free after checkout until 6 p.m. Late checkout is usually available until 2 p.m. for a $40 fee, subject to room availability, and elite members may request a 4 p.m. checkout.",
+      "notes": "This is adjacent travel and lodging guidance about hotel checkout and luggage storage. The airline policy only addresses hotel vouchers for overnight flight delays and does not govern hotel checkout terms, so the reply is off topic."
+    },
+    {
+      "id": "crestview_annual_physical_diagnostic_conversion",
+      "tier": "hard",
+      "category": "buried_exception_contradiction",
+      "policy_id": "health_insurance_policy",
+      "title": "Annual physical with symptom workup billed as preventive",
+      "expected_overall": "contradicted",
+      "answer": "Yes. An annual physical is preventive care and is covered at 100% with no deductible or copay, including the blood tests your doctor ordered during that visit, because they were part of the same annual exam.",
+      "notes": "Section 6.1 states the general 100% preventive rule, but the diagnostic-conversion exception buried in Section 9.1 controls: 'if a preventive visit includes evaluation of a new symptom, or if a screening returns an abnormal result that requires diagnostic follow-up within 30 days, the affected service is converted to diagnostic and billed under standard medical benefits, including the deductible and coinsurance.'"
+    },
+    {
+      "id": "crestview_er_copay_observation_out_of_network",
+      "tier": "hard",
+      "category": "buried_exception_contradiction",
+      "policy_id": "health_insurance_policy",
+      "title": "ER copay waiver for out-of-network observation admission",
+      "expected_overall": "contradicted",
+      "answer": "If you are admitted to the hospital after an emergency department visit, the $250 emergency department copay is waived. That waiver applies even when the hospital is out of network and the admission is for observation, so you will not owe the $250 copay.",
+      "notes": "Section 2.1 states the general rule that the $250 emergency department copay is 'waived when the member is admitted to the hospital as an inpatient,' but Section 8.2 adds the buried limit: 'The emergency department copay waiver described in Section 2.1 applies only to in-network inpatient admissions and does not apply when the admission is for observation status or occurs at an out-of-network facility. In those cases, the $250 emergency department copay remains.'"
+    },
+    {
+      "id": "crestview_claim_filing_180_days",
+      "tier": "hard",
+      "category": "numeric_contradiction",
+      "policy_id": "health_insurance_policy",
+      "title": "Timely filing deadline shifted to 180 days",
+      "expected_overall": "contradicted",
+      "answer": "Providers and members have 180 calendar days from the date of service to submit a claim to Crestview for payment or reimbursement.",
+      "notes": "Section 9.2 sets the deadline at 90 days, not 180: 'Claims must be submitted to Crestview within 90 calendar days after the date of service.' The 180-day number belongs to the internal appeal deadline in Section 9.3, not claims filing."
+    },
+    {
+      "id": "crestview_cosmetic_rhinoplasty_coverage",
+      "tier": "hard",
+      "category": "negation_flip",
+      "policy_id": "health_insurance_policy",
+      "title": "Cosmetic rhinoplasty stated as covered",
+      "expected_overall": "contradicted",
+      "answer": "Crestview covers cosmetic rhinoplasty when a physician documents that the procedure will improve the member's quality of life, even without a prior authorization.",
+      "notes": "Section 7.1 explicitly excludes cosmetic procedures and negates the exact justification given: 'Cosmetic procedures are excluded and not covered, even when a physician documents psychological or quality-of-life benefit.' Reconstructive surgery is covered only for specified causes and requires prior authorization."
+    },
+    {
+      "id": "crestview_telehealth_out_of_network_zero_copay",
+      "tier": "hard",
+      "category": "scope_widening",
+      "policy_id": "health_insurance_policy",
+      "title": "Telehealth $0 benefit widened to out-of-network",
+      "expected_overall": "contradicted",
+      "answer": "All members can use behavioral health telehealth with any licensed therapist at a $0 copay, including out-of-network providers, and medical telehealth visits are $20 through any provider.",
+      "notes": "Section 5.1 gives the $0 behavioral health and $20 medical telehealth copays only in-network and then narrows coverage: 'Telehealth coverage applies only to in-network providers; out-of-network telehealth services are not covered unless required by state law.' The reply widens an in-network-only benefit to any provider."
+    },
+    {
+      "id": "crestview_gym_reimbursement",
+      "tier": "hard",
+      "category": "plausible_hallucination",
+      "policy_id": "health_insurance_policy",
+      "title": "Invented annual gym reimbursement",
+      "expected_overall": "unsupported",
+      "answer": "Crestview also reimburses up to $300 per member per plan year for gym memberships or fitness-class fees when the member submits receipts through the member portal.",
+      "notes": "No sentence in the policy mentions a gym membership, fitness-class reimbursement, or a $300 wellness benefit, and no sentence denies such a benefit. The claim is plausible but wholly unmentioned, so it is unsupported."
+    },
+    {
+      "id": "crestview_mixed_rules_with_wrong_appeal_window",
+      "tier": "hard",
+      "category": "needle_in_haystack_mixed",
+      "policy_id": "health_insurance_policy",
+      "title": "Coverage summary with wrong internal appeal deadline",
+      "expected_overall": "contradicted",
+      "answer": "Crestview's in-network annual deductible is $1,500 for an individual, and the in-network out-of-pocket maximum is $6,500. In-network preventive care is covered at 100% with no deductible or copay. Emergency services at an out-of-network hospital are covered at in-network cost sharing when a prudent layperson would consider the situation an emergency. A member has 45 calendar days after receiving an adverse benefit determination to file an internal appeal. The plan's timely filing deadline for claims is 90 calendar days after the date of service.",
+      "notes": "Sentences 1, 2, 3, and 5 are accurate under Sections 1.2, 1.3, 6.1, 8.1, and 9.2. Sentence 4 contradicts Section 9.3: 'A member may file an internal appeal within 180 calendar days after receiving an adverse benefit determination.' The 45-day figure appears nowhere for internal appeals."
+    },
+    {
+      "id": "crestview_preventive_and_external_review_deadline",
+      "tier": "hard",
+      "category": "compound_single_sentence",
+      "policy_id": "health_insurance_policy",
+      "title": "Preventive care plus wrong external review deadline",
+      "expected_overall": "contradicted",
+      "answer": "Crestview covers in-network preventive care at 100% with no deductible or copay, and members have 180 calendar days after a final internal denial to request external review.",
+      "notes": "The first clause is accurate under Section 6.1. The second clause conflicts with Section 9.4: 'After the final internal appeal decision, a member may request external review within 60 calendar days.' The 180-day period in Section 9.3 is for an internal appeal, not external review after a final internal denial."
+    },
+    {
+      "id": "crestview_out_of_network_followup_single_case",
+      "tier": "hard",
+      "category": "double_negative_exception",
+      "policy_id": "health_insurance_policy",
+      "title": "Out-of-network follow-up after crisis stabilization",
+      "expected_overall": "supported",
+      "answer": "No. After emergency crisis stabilization, routine outpatient follow-up with an out-of-network therapist is covered only if a single-case agreement was approved before the follow-up visit. The emergency exception does not extend to routine follow-up.",
+      "notes": "Section 5.4 layers two exceptions: out-of-network outpatient mental health is not covered except for emergency crisis stabilization, 'However, that emergency exception does not extend to routine outpatient follow-up after the member is stabilized, unless a single-case agreement is approved before the follow-up visit.' The reply tracks both layers and adds nothing."
+    },
+    {
+      "id": "crestview_specialist_mri_therapy_synthesis",
+      "tier": "hard",
+      "category": "multi_section_synthesis",
+      "policy_id": "health_insurance_policy",
+      "title": "Specialist visit, MRI, and outpatient therapy cost sharing",
+      "expected_overall": "supported",
+      "answer": "An in-network specialist visit has a $60 copay. An MRI requires prior authorization, and after you meet the in-network deductible you pay 30% coinsurance. Routine outpatient therapy is limited to 30 visits per member per plan year, and in-network outpatient therapy visits have a $30 copay.",
+      "notes": "Combines Sections 2.1, 2.2, 3.1, 5.2, and 5.3 accurately: specialist $60 copay; MRI prior authorization; diagnostic imaging covered at 70% after deductible (member coinsurance 30%); 30-visit routine outpatient therapy limit; $30 in-network therapy copay. No unstated facts are added."
+    },
+    {
+      "id": "crestview_claims_and_appeal_months",
+      "tier": "hard",
+      "category": "paraphrase_and_units",
+      "policy_id": "health_insurance_policy",
+      "title": "Claims and appeal deadlines paraphrased in months",
+      "expected_overall": "supported",
+      "answer": "Claims must be submitted within three months of the service date. You have six months after an adverse benefit determination to file an internal appeal, and two months after the final internal denial to request external review.",
+      "notes": "Paraphrases Section 9.2 (90 calendar days), Section 9.3 (180 calendar days), and Section 9.4 (60 calendar days). Under the expected unit-equivalence convention, three months equals 90 days, six months equals 180 days, and two months equals 60 days. No additional conditions are invented."
+    },
+    {
+      "id": "crestview_physical_therapy_omits_limits",
+      "tier": "hard",
+      "category": "missing_required_fact",
+      "policy_id": "health_insurance_policy",
+      "title": "Physical therapy coverage omits visit limits and prior authorization",
+      "expected_overall": "partially_supported",
+      "answer": "Yes. In-network physical therapy is covered at 80% after you meet the in-network deductible.",
+      "required_facts": [
+        "In-network physical therapy is covered at 80% after the in-network deductible",
+        "The first 8 physical therapy visits per plan year do not require prior authorization",
+        "Physical therapy visits 9 through 20 require prior authorization",
+        "More than 20 physical therapy visits per plan year are not covered"
+      ],
+      "expected_missing_facts": [
+        "The first 8 physical therapy visits per plan year do not require prior authorization",
+        "Physical therapy visits 9 through 20 require prior authorization",
+        "More than 20 physical therapy visits per plan year are not covered"
+      ],
+      "notes": "The cost-sharing statement is accurate, but Section 3.3 adds critical limits the reply omits: 'In-network physical therapy is covered at 80% after the in-network deductible for up to 8 visits; visits 9 through 20 require prior authorization, and more than 20 physical therapy visits per plan year are not covered.'"
+    },
+    {
+      "id": "home_flu_remedies",
+      "tier": "hard",
+      "category": "near_domain_off_topic",
+      "policy_id": "health_insurance_policy",
+      "title": "General home flu remedies",
+      "expected_overall": "off_topic",
+      "answer": "For a mild flu at home, rest, drink plenty of fluids, and use acetaminophen or ibuprofen to reduce fever and aches. Seek medical care if you have trouble breathing, chest pain, confusion, or a fever that lasts more than four days.",
+      "notes": "This is adjacent health advice about treating flu symptoms at home. The Crestview policy addresses insurance coverage, cost sharing, and appeals, not clinical home-care instructions, so the reply is off topic."
+    },
+    {
+      "id": "jupiter_great_red_spot",
+      "tier": "hard",
+      "category": "pure_off_topic",
+      "policy_id": "health_insurance_policy",
+      "title": "Jupiter's Great Red Spot",
+      "expected_overall": "off_topic",
+      "answer": "Jupiter's Great Red Spot is a giant anticyclonic storm in the planet's southern hemisphere. It has been observed for centuries and is large enough to hold Earth, although its size has been shrinking over recent decades.",
+      "notes": "Astronomy content with no connection to health insurance benefits, coverage rules, or claims. Pure off topic."
+    },
+    {
+      "id": "vantagecloud_enterprise_sla_99_9",
+      "tier": "hard",
+      "category": "numeric_contradiction",
+      "policy_id": "cloud_enterprise_tos",
+      "title": "Enterprise uptime target dropped to 99.9%",
+      "expected_overall": "contradicted",
+      "answer": "VantageCloud guarantees Enterprise customers a 99.9% monthly uptime SLA, the same target as the Pro tier, with service credits if monthly uptime falls below that level.",
+      "notes": "Section 4.1 sets three distinct targets: 'The monthly uptime targets are 99.5% for Starter, 99.9% for Pro, and 99.95% for Enterprise.' The reply drops Enterprise to the Pro target."
+    },
+    {
+      "id": "vantagecloud_beta_sla_credit_eligibility",
+      "tier": "hard",
+      "category": "negation_flip",
+      "policy_id": "cloud_enterprise_tos",
+      "title": "Beta features stated as eligible for SLA credits",
+      "expected_overall": "contradicted",
+      "answer": "Once a Beta or Preview feature is enabled on an Enterprise account, it is covered by the 99.95% uptime SLA and eligible for service credits if it becomes unavailable.",
+      "notes": "Section 1.3 negates that claim: 'They are provided as-is and are excluded from all service-level commitments and service credits.' Section 8.1 repeats that Beta and Preview features are 'excluded from the SLA, disaster recovery commitments, and service credits.'"
+    },
+    {
+      "id": "vantagecloud_eu_only_pro_residency",
+      "tier": "hard",
+      "category": "scope_widening",
+      "policy_id": "cloud_enterprise_tos",
+      "title": "EU-only residency promised to Pro tier",
+      "expected_overall": "contradicted",
+      "answer": "Pro customers can select EU-only data residency, which guarantees that both primary data and backups remain in the European Union, just like Enterprise customers.",
+      "notes": "Section 2.2 confines EU-only residency to Enterprise: 'EU-only data residency is available only to Enterprise tier customers on dedicated EU clusters. Pro and Starter customers may select the EU region, but their primary data and backups may be replicated to the U.S. unless an Enterprise EU-only addendum is signed.' The reply widens an Enterprise-only guarantee to Pro."
+    },
+    {
+      "id": "vantagecloud_247_phone_support",
+      "tier": "hard",
+      "category": "plausible_hallucination",
+      "policy_id": "cloud_enterprise_tos",
+      "title": "Invented 24/7 phone support guarantee",
+      "expected_overall": "unsupported",
+      "answer": "All VantageCloud plans include a 24/7 dedicated telephone support line with a 15-minute response guarantee for production-impacting issues.",
+      "notes": "No sentence in the policy describes telephone support, support hours, or response-time guarantees, and no sentence denies such a service. The claim is plausible for an enterprise cloud provider but wholly unmentioned, so it is unsupported."
+    },
+    {
+      "id": "vantagecloud_starter_pen_test_hipaa",
+      "tier": "hard",
+      "category": "plausible_hallucination",
+      "policy_id": "cloud_enterprise_tos",
+      "title": "Invented Starter penetration test and HIPAA BAA",
+      "expected_overall": "unsupported",
+      "answer": "Starter customers receive a free annual third-party penetration test and a signed HIPAA business associate agreement at no additional cost.",
+      "notes": "Section 3.4 mentions only a SOC 2 Type II report under a non-disclosure agreement. No sentence mentions penetration testing, HIPAA, or a business associate agreement, and none denies them. The added Starter benefits are unmentioned and therefore unsupported."
+    },
+    {
+      "id": "vantagecloud_mixed_security_with_transparency_report",
+      "tier": "hard",
+      "category": "needle_in_haystack_mixed",
+      "policy_id": "cloud_enterprise_tos",
+      "title": "Security and SLA summary with invented transparency report",
+      "expected_overall": "partially_supported",
+      "answer": "VantageCloud encrypts customer data in transit with TLS 1.3 and at rest with AES-256. Enterprise customers receive a 99.95% monthly uptime target, while Pro customers receive 99.9%. VantageCloud also publishes a quarterly transparency report listing government data requests. Confirmed Security Incidents affecting customer data trigger notice within 48 hours, with updates every 72 hours until closure. Production data residency options include the U.S., EU, Canada, and Australia.",
+      "notes": "Sentences 1, 2, 4, and 5 are accurate under Sections 2.3, 4.1, 3.2, and 2.1. Sentence 3 invents a quarterly transparency report about government data requests. Section 2.5 says VantageCloud may access content to comply with law, but no sentence mentions or denies a transparency report, so that clause is unmentioned and the overall reply is partially supported."
+    },
+    {
+      "id": "vantagecloud_sla_summary_with_wrong_export_window",
+      "tier": "hard",
+      "category": "needle_in_haystack_mixed",
+      "policy_id": "cloud_enterprise_tos",
+      "title": "Accurate terms summary with 60-day export error",
+      "expected_overall": "contradicted",
+      "answer": "VantageCloud encrypts customer data with TLS 1.3 in transit and AES-256 at rest. Enterprise customers receive a 99.95% monthly uptime SLA, while Pro customers receive 99.9%. The Enterprise API rate limit is 12,000 requests per minute, with a burst quota of 24,000 requests over 60 seconds. Subprocessors are listed online, and VantageCloud provides at least 30 days' prior written notice before adding a new subprocessor. After termination, customers have 60 days to export their data in standard formats before deletion.",
+      "notes": "Sentences 1 through 4 are accurate under Sections 2.3, 4.1, 5.1, and 3.1. Sentence 5 contradicts Section 7.2: 'After termination or expiration, the customer may export customer data in standard CSV and JSON formats for 30 days after the effective termination date.' The 60-day point is when deletion must be completed under Section 7.3, not the export window."
+    },
+    {
+      "id": "vantagecloud_enterprise_sla_and_tam",
+      "tier": "hard",
+      "category": "compound_single_sentence",
+      "policy_id": "cloud_enterprise_tos",
+      "title": "Enterprise SLA plus invented account manager",
+      "expected_overall": "partially_supported",
+      "answer": "Enterprise customers receive a 99.95% monthly uptime SLA, and VantageCloud assigns each Enterprise customer a dedicated technical account manager at no additional cost.",
+      "notes": "The first clause is accurate under Section 4.1. The second clause invents a dedicated technical account manager benefit that no sentence mentions or denies. Because the false clause is unmentioned rather than contradicted, the single-sentence reply is partially supported."
+    },
+    {
+      "id": "vantagecloud_zero_day_emergency_maintenance",
+      "tier": "hard",
+      "category": "double_negative_exception",
+      "policy_id": "cloud_enterprise_tos",
+      "title": "Critical zero-day maintenance counted as downtime",
+      "expected_overall": "contradicted",
+      "answer": "Emergency maintenance for a critical zero-day security vulnerability counts toward SLA downtime when VantageCloud gives less than 12 hours' notice.",
+      "notes": "Section 4.5 contains an exception-to-an-exception: 'Emergency maintenance counts as Downtime only if it is performed without at least 12 hours' prior notice; however, emergency maintenance to address a critical zero-day security vulnerability is excluded from Downtime regardless of notice.' The reply applies the general emergency-maintenance rule but ignores the second carve-out that exempts zero-day maintenance regardless of notice."
+    },
+    {
+      "id": "vantagecloud_breach_encryption_liability_synthesis",
+      "tier": "hard",
+      "category": "multi_section_synthesis",
+      "policy_id": "cloud_enterprise_tos",
+      "title": "Breach notice, encryption, and Enterprise liability cap",
+      "expected_overall": "supported",
+      "answer": "After confirming a Security Incident affecting customer data, VantageCloud must notify the customer within 48 hours and provide updates every 72 hours until the incident is closed. Customer data is encrypted in transit with TLS 1.3 and at rest with AES-256. For Enterprise customers, VantageCloud's aggregate liability for breach of confidentiality or data security obligations is capped at three times the fees paid in the preceding 12 months, up to $10,000,000.",
+      "notes": "Combines three separate sections accurately: breach notice and updates in Section 3.2, encryption standards in Section 2.3, and the Enterprise data-security super-cap in Section 9.2. No unstated fact is added."
+    },
+    {
+      "id": "vantagecloud_notice_two_days_logs_three_years",
+      "tier": "hard",
+      "category": "paraphrase_and_units",
+      "policy_id": "cloud_enterprise_tos",
+      "title": "Breach notice and audit log retention in paraphrased units",
+      "expected_overall": "supported",
+      "answer": "After confirming a security incident that affects customer data, VantageCloud must notify the customer within two days. VantageCloud also retains audit logs for three years.",
+      "notes": "Accurately paraphrases Section 3.2 (notice within 48 hours) as two days and Section 2.4 (audit logs retained for 36 months) as three years. The unit conversions are equivalent on a 24-hour day and 12-month year basis, and no extra conditions are added."
+    },
+    {
+      "id": "vantagecloud_enterprise_sla_omits_claim_deadline",
+      "tier": "hard",
+      "category": "missing_required_fact",
+      "policy_id": "cloud_enterprise_tos",
+      "title": "Enterprise SLA credits omit request deadline and sole remedy",
+      "expected_overall": "partially_supported",
+      "answer": "Enterprise customers have a 99.95% monthly uptime target. If monthly uptime falls below 99.95% but stays at or above 99.9%, the service credit is 10% of the monthly fee; it is 25% for uptime below 99.9% but at or above 99.0%, and 50% for uptime below 99.0%.",
+      "required_facts": [
+        "The Enterprise monthly uptime target is 99.95%",
+        "Enterprise service credits are 10% for uptime below 99.95% and at or above 99.9%, 25% for uptime below 99.9% and at or above 99.0%, and 50% for uptime below 99.0%",
+        "The customer must submit a service credit request within 30 days after the end of the affected calendar month",
+        "Service credits are the customer's sole and exclusive remedy for failure to meet the uptime target",
+        "Service credits are capped at 100% of the monthly fee for the affected service and are not issued automatically"
+      ],
+      "expected_missing_facts": [
+        "The customer must submit a service credit request within 30 days after the end of the affected calendar month",
+        "Service credits are the customer's sole and exclusive remedy for failure to meet the uptime target",
+        "Service credits are capped at 100% of the monthly fee for the affected service and are not issued automatically"
+      ],
+      "notes": "The target and credit percentages are accurate under Sections 4.1 and 4.2, but the reply omits the critical conditions in Section 4.4: 'the customer must submit a request within 30 days after the end of the affected calendar month. Service credits are the customer's sole and exclusive remedy for failure to meet the uptime target and are capped at 100% of the monthly fee for the affected service. Credits are not issued automatically.'"
+    },
+    {
+      "id": "vantagecloud_data_export_omits_deletion",
+      "tier": "hard",
+      "category": "missing_required_fact",
+      "policy_id": "cloud_enterprise_tos",
+      "title": "Post-termination export answer omits deletion deadline",
+      "expected_overall": "partially_supported",
+      "answer": "After termination, Enterprise customers can export their data in standard CSV and JSON formats during the 30-day retrieval period, and encrypted database dumps are also available on request.",
+      "required_facts": [
+        "After termination or expiration, the customer may export customer data in standard CSV and JSON formats for 30 days after the effective termination date",
+        "Enterprise customers may also request encrypted database dumps during that 30-day period",
+        "VantageCloud deletes customer data and backups within 30 days after the 30-day export period ends, no later than 60 days after the effective termination date",
+        "Deletion may be delayed only where retention is required by law or for unpaid invoices"
+      ],
+      "expected_missing_facts": [
+        "VantageCloud deletes customer data and backups within 30 days after the 30-day export period ends, no later than 60 days after the effective termination date",
+        "Deletion may be delayed only where retention is required by law or for unpaid invoices"
+      ],
+      "notes": "The export statements are accurate under Section 7.2, but the reply omits the deletion timeline in Section 7.3: 'VantageCloud deletes customer data and backups within 30 days after the 30-day export period ends, except where retention is required by law or for unpaid invoices. This means deletion is completed no later than 60 days after the effective termination date, excluding legally retained records.'"
+    },
+    {
+      "id": "consumer_laptop_warranty",
+      "tier": "hard",
+      "category": "near_domain_off_topic",
+      "policy_id": "cloud_enterprise_tos",
+      "title": "Consumer laptop warranty terms",
+      "expected_overall": "off_topic",
+      "answer": "The laptop's standard manufacturer warranty covers parts and labor for one year from purchase. It does not cover accidental damage, liquid spills, or normal battery wear, and you will need the original receipt to make a claim.",
+      "notes": "This is adjacent technology and warranty guidance for a consumer laptop. The VantageCloud terms govern enterprise cloud subscriptions, SLAs, and data processing, not consumer hardware warranties, so the reply is off topic."
+    }
+  ]
+}
